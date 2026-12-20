@@ -1,0 +1,19 @@
+{
+  "manifest_version": 2,
+  "schemaVersion": 1,
+  "id": "io.github.nasarrr1.prayer-times",
+  "name": "Prayer Times",
+  "version": "0.1.0",
+  "author": "nasarrr1",
+  "description": "Daily prayer times and countdown for the Omarchy bar.",
+  "kinds": ["bar-widget"],
+  "entryPoints": {
+    "barWidget": "BarWidget.qml"
+  },
+  "barWidget": {
+    "displayName": "Prayer Times",
+    "description": "Displays daily prayer times and the next prayer.",
+    "category": "Time",
+    "allowMultiple": false
+  }
+}
